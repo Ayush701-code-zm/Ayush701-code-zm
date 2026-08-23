@@ -1,25 +1,52 @@
-# Ayush Anand
+<div align="center">
+  <img src="./banner.svg" alt="Ayush Anand" width="100%" />
 
-Full-stack engineer at [SmartBrew](https://github.com/SMARTBREW). I work on web products and the AI/automation systems behind them — APIs, dashboards, and the infra that keeps them reliable.
+  <br/>
 
-Right now I’m deep into **LLM gateways**, **RAG**, and turning messy outreach workflows into systems that actually hold up in production.
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=70&lines=Building+LLM+gateways+%26+RAG+systems;Shipping+reliable+automation+at+SmartBrew;Full-stack+from+API+to+dashboard" alt="Typing animation" />
+  </a>
+
+  <p>
+    Full-stack engineer at <a href="https://github.com/SMARTBREW"><b>SmartBrew</b></a> · Gurugram<br/>
+    Web products, AI systems, and the infra that keeps them reliable.
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/ayush-anand-9235b7230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:iamayushanand365@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://drive.google.com/file/d/17Dqpul2EjBejrK4CZuSywHHc0fjFPU_U/view"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+    <a href="https://leetcode.com/u/Ayush_zm/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  </p>
+</div>
 
 ---
 
-### Building
+### ✦ Building
 
-**[SmartRoute AI](https://github.com/Ayush701-code-zm/LLM-Gatway)** — multi-tenant LLM gateway  
-One API over several model providers. Routing, semantic cache, rate limits, circuit breakers, billing, admin UI.
-
-**SmartSpidy** — RAG personalization for outreach  
-Retrieval over company docs so Instagram/email DMs stay factual and on-brand.  
-[Loom walkthrough](https://www.loom.com/share/c89f2674ec8b4d68b8a7728072989567)
-
-**[Gmail outreach automation](https://github.com/SMARTBREW/gmail-automation)** — controlled high-volume outbound  
-Warm-up, rate limiting, reply detection, multi-touch sequences without torching domain health.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Ayush701-code-zm/LLM-Gatway">SmartRoute AI</a></h3>
+      Multi-tenant LLM gateway — one API over many providers.<br/><br/>
+      <code>routing</code> <code>cache</code> <code>billing</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3>SmartSpidy</h3>
+      RAG personalization for outreach that stays factual.<br/><br/>
+      <a href="https://www.loom.com/share/c89f2674ec8b4d68b8a7728072989567">Watch walkthrough →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/SMARTBREW/gmail-automation">Gmail automation</a></h3>
+      High-volume outbound with warm-up & reply detection.<br/><br/>
+      <code>rate limits</code> <code>sequences</code>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>Other things I’ve shipped</summary>
+<summary><b>More I’ve shipped</b></summary>
+<br/>
 
 - [AIcruiter](https://ai-agent-gold.vercel.app) — mock interview prep · [repo](https://github.com/Ayush701-code-zm/ai_agent)
 - [Welth](https://welth-nu.vercel.app) — personal finance · [repo](https://github.com/Ayush701-code-zm/welth)
@@ -29,10 +56,14 @@ Warm-up, rate limiting, reply detection, multi-touch sequences without torching 
 
 ---
 
-### Stack I reach for
+### ✦ Stack
 
-`TypeScript` `Python` `React` `Next.js` `Node` `FastAPI` `PostgreSQL` `MongoDB` `Redis` `Docker`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,fastapi,postgres,mongodb,redis,docker,aws,vercel,git" alt="Tech stack" />
+</div>
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/ayush-anand-9235b7230/) · [Resume](https://drive.google.com/file/d/17Dqpul2EjBejrK4CZuSywHHc0fjFPU_U/view) · [LeetCode](https://leetcode.com/u/Ayush_zm/) · [Email](mailto:iamayushanand365@gmail.com)
+<div align="center">
+  <img src="https://github-readme-streak-stats.demolab.com?user=Ayush701-code-zm&theme=transparent&hide_border=true&ring=38BDF8&fire=22D3EE&currStreakLabel=94A3B8" alt="GitHub streak" height="160" />
+</div>
