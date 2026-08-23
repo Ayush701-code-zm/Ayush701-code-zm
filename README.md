@@ -54,4 +54,6 @@ Warm-up, rate limiting, reply detection, multi-touch sequences without torching 
 
 ### Stack
 
-`TypeScript` `Python` `React` `Next.js` `Node` `FastAPI` `PostgreSQL` `MongoDB` `Redis` `Docker` `AWS`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,fastapi,postgres,mongodb,redis,docker,aws,vercel,git" alt="Tech stack" />
+</p>
