@@ -11,7 +11,7 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/ayush-anand-9235b7230/">
+    <a href="https://www.linkedin.com/in/ayush-anand-dev">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:iamayushanand365@gmail.com">
@@ -49,6 +49,15 @@ Warm-up, rate limiting, reply detection, multi-touch sequences without torching 
 - [ChitChat](https://github.com/Ayush701-code-zm/chitchat) — realtime chat
 
 </details>
+
+### Open Source
+
+Merged PRs across Python and Node.js ecosystems:
+- [axios/axios#11442](https://github.com/axios/axios/pull/11442) (stop leaking socket destroy listeners on keep-alive sockets)
+- [strands-agents/harness-sdk#5998](https://github.com/strands-agents/harness-sdk/pull/5998) (map Gemini structured_output 429s to ModelThrottledException)
+- [optuna/optuna#6959](https://github.com/optuna/optuna/pull/6959) (skip NaN custom target values in optimization history plots)
+- [docling-project/docling#5272](https://github.com/docling-project/docling/pull/5272) (attach image captions to their parent picture in Markdown export)
+- [huggingface/sentence-transformers#4350](https://github.com/huggingface/sentence-transformers/pull/4350) (preserve CrossEncoder positional args after device)
 
 ---
 
