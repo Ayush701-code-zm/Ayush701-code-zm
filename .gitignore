@@ -1,0 +1,4 @@
+preview*.png
+_preview_*.html
+__pycache__/
+*.pyc
