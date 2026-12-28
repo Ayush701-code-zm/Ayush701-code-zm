@@ -1,19 +1,19 @@
 {
   "username": "Ayush701-code-zm",
-  "fetched_at": "2026-12-27T07:56:24Z",
+  "fetched_at": "2026-12-28T08:58:33Z",
   "followers": 7,
   "public_repos": 75,
   "contributions": {
-    "total": 731,
-    "commits": 492,
-    "prs": 26,
+    "total": 724,
+    "commits": 486,
+    "prs": 27,
     "issues": 1,
     "reviews": 0,
     "stats": {
-      "total_days": 365,
-      "active_days": 301,
+      "total_days": 366,
+      "active_days": 303,
       "longest_streak": 18,
-      "current_streak": 10,
+      "current_streak": 12,
       "busiest_day": {
         "date": "2026-11-10",
         "count": 30
@@ -95,7 +95,7 @@
           "month": "2026-12",
           "label": "Dec",
           "year": "2026",
-          "count": 49
+          "count": 53
         }
       ]
     },
@@ -2132,8 +2132,13 @@
         "contributionDays": [
           {
             "date": "2026-12-27",
-            "contributionCount": 0,
+            "contributionCount": 2,
             "weekday": 0
+          },
+          {
+            "date": "2026-12-28",
+            "contributionCount": 2,
+            "weekday": 1
           }
         ]
       }
@@ -2143,7 +2148,7 @@
     {
       "repo": "axios/axios",
       "short_repo": "axios",
-      "stars": 109617,
+      "stars": 109619,
       "number": 11442,
       "title": "fix(http): stop leaving a socket destroy listener on keep-alive sockets",
       "url": "https://github.com/axios/axios/pull/11442",
@@ -2152,7 +2157,7 @@
     {
       "repo": "docling-project/docling",
       "short_repo": "docling",
-      "stars": 72477,
+      "stars": 72520,
       "number": 5272,
       "title": "fix(md): parent the image caption with its picture",
       "url": "https://github.com/docling-project/docling/pull/5272",
@@ -2161,7 +2166,7 @@
     {
       "repo": "huggingface/sentence-transformers",
       "short_repo": "sentence-transformers",
-      "stars": 19430,
+      "stars": 19437,
       "number": 4350,
       "title": "Fix CrossEncoder dropping positional args after device",
       "url": "https://github.com/huggingface/sentence-transformers/pull/4350",
@@ -2170,7 +2175,7 @@
     {
       "repo": "optuna/optuna",
       "short_repo": "optuna",
-      "stars": 15307,
+      "stars": 15315,
       "number": 6959,
       "title": "Skip NaN custom target values in `plot_optimization_history` with `error_bar=True`",
       "url": "https://github.com/optuna/optuna/pull/6959",
@@ -2179,7 +2184,7 @@
     {
       "repo": "strands-agents/harness-sdk",
       "short_repo": "harness-sdk",
-      "stars": 9570,
+      "stars": 9577,
       "number": 5998,
       "title": "fix(gemini): map structured_output 429s to ModelThrottledException",
       "url": "https://github.com/strands-agents/harness-sdk/pull/5998",
